@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    /* Basic Setup */
+    "target": "ES2020",
+    "module": "commonjs",
+    // "moduleResolution": "NodeNext",
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Node.js Environment */
+    "types": ["node"],
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Type Safety */
+    "strict": true,
+    "skipLibCheck": true,
+
+    /* Optional: Source maps for debugging */
+    "sourceMap": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
