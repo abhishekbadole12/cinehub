@@ -16,6 +16,6 @@ router.get("/trending/movie/:timeWindow", getTrendingMovies);
  * @desc    Get detailed info of a movie (details + credits + similar)
  * @access  Public
  */
-router.get("/:id", getMovieDetails);
+router.get("/movie/:id", getMovieDetails);
 
 export default router;
